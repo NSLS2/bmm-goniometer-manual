@@ -2,13 +2,13 @@ name: Sphinx docs to gh-pages
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   pull_request:
-    branches: [master]
+    branches: [main]
   workflow_dispatch:
     inputs:
       publish:
-        description: Publish to gh-pages (master only)
+        description: Publish to gh-pages (main only)
         type: boolean
         default: false
 
@@ -40,7 +40,7 @@ jobs:
         run: pixi run --locked docs
       - name: Publish documentation
         if: >-
-          ${{ !env.ACT && github.ref == 'refs/heads/master' &&
+          ${{ !env.ACT && github.ref == 'refs/heads/main' &&
               (github.event_name == 'push' ||
                (github.event_name == 'workflow_dispatch' && inputs.publish)) }}
         uses: uibcdf/action-sphinx-docs-to-gh-pages@dc3020b423e451c0edbe05ca4ff85b8ae507819f # v3.0.0
