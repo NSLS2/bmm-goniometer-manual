@@ -342,7 +342,10 @@ The use of this automation is `strongly` encouraged.  Doing so
 attaches the results of the alignment as metadata to subsequent XRR
 scans.  This allows a trail of experimental provenance throughout the
 experiment, allowing the generation of detailed, useful reports on the
-XRR measurements.  See :numref:`Section %s <reports>`.
+XRR measurements.  
+
+..
+  See :numref:`Section %s <reports>`.
 
 If more than 3 iterations are needed, the number of iterations can be
 specified as an argument to the plan:
