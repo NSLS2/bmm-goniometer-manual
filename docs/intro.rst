@@ -152,17 +152,18 @@ BMM's staff have offices on the outer hallway of Building 743.
 Acknowledgements
 ----------------
 
-Pride of place goes to the late Jimmy Biancarosa and to Don Abel, the
-excellent technicians who helped build BMM and outfit it with kit
-that works.  Truly nothing would have ever happened at BMM without them.
+Pride of place goes to Don Abel and Matt Shaw and to the late Jimmy
+Biancarosa. They are the excellent technicians who helped build BMM
+and outfit it with kit that works.  Truly nothing would have ever
+happened at BMM without them.
 
 BMM's `Bluesky <https://blueskyproject.io/>`__ profile was mostly
 written by Bruce.  But this would not have happened without the help
 of several members of NSLS-II's DSSI program.  In particular, I want
 to thank Dan Allan, Tom Caswell, Josh Lynch, Jakub Wlodek, Max
-Rakitin, Dmitri Gavrilov, Stuart Campbell, Abby Giles, Garrett Bishof,
-Nate Maytan, Matt Snyder, Oksana Ivashkevych, Ryan Jaskiel, AJ Sliger,
-John Sinsheimer, and Jun Ma.  
+Rakitin, Roman Chernikov, Kari Berry, AJ Sliger, Jun Ma, John
+Sinsheimer, Dmitri Gavrilov, Stuart Campbell, Abby Giles, Garrett
+Bishof, Nate Maytan, Matt Snyder, and Oksana Ivashkevych.
 
 Thanks to every BMM user |nd| being a BMM user means being a beta tester
 for the beamline software!
@@ -170,10 +171,8 @@ for the beamline software!
 Aside from the Bluesky ecosystem, BMM makes use of `lots of great
 python tools
 <https://speakerdeck.com/jakevdp/the-unexpected-effectiveness-of-python-in-science?slide=52>`__.
-Matt Newville's `Larch <http://xraypy.github.io/xraylarch/>`__ is used
-to process every XAS scan that gets measured and Matt's `lmfit
-<https://lmfit.github.io/lmfit-py/>`__ is used for many alignment
-chores.
+Matt Newville's `lmfit <https://lmfit.github.io/lmfit-py/>`__ is used
+for many alignment chores.
 
 This documentation project uses `Sphinx
 <https://www.sphinx-doc.org/en/master/index.html>`__ and the lovely
