@@ -69,9 +69,9 @@ Slack and Data Access
 ~~~~~~~~~~~~~~~~~~~~~
 
 At the beginning of your experiment, you will be invited to the BMM
-Slack workspace.  There you can follow along with the progress of the
-experiment in the ``#pass-123456-bmm channel``, where ``123456`` will
-be the proposal number of your experiment.
+Slack [#f1]_ workspace.  There you can follow along with the progress
+of the experiment in the ``#pass-123456-bmm channel``, where
+``123456`` will be the proposal number of your experiment.
 
 There is also a channel called ``#pass-123456`` which is for use as a
 discussion channel.
@@ -183,13 +183,11 @@ from the `The Executable Book Project
 using the ``appendix.py`` extension from
 https://github.com/heig-tin-info/handout.
 
-This manual uses a GitHub action to build and deploy `(see details
-here)
-<https://github.com/marketplace/actions/sphinx-docs-to-github-pages>`__
-this document whenever a ``git push`` happens.  We are grateful to the
-`UIBCDF <https://github.com/uibcdf/action-sphinx-docs-to-gh-pages>`__
-developers for this continuous deployment capability.
-
+Automated building of this manual is accomplished using a pixi-based
+CI workflow contributed by `Kari Barry
+<https://www.bnl.gov/staff/kbarry>`__ which converts the `Sphinx
+<https://www.sphinx-doc.org/en/master/index.html>`__ document to
+GitHub pages.
 
 
 
@@ -207,3 +205,9 @@ documentation.
 See the `LICENSE file
 <https://github.com/NSLS2/bmm-profile-collection/blob/main/LICENSE>`__
 for details.
+
+.. rubric:: Footnotes
+
+.. [#f1] Any mentions of commercial software or hardware products
+         within this manual are for information only; they do not
+         imply recommendation or endorsement by NIST.
