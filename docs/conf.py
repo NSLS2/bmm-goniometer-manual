@@ -20,8 +20,8 @@ sys.path.insert(0, os.path.abspath(os.path.join('sphinx', 'ext')))
 # -- Project information -----------------------------------------------------
 
 project = 'BMM Goniometer Manual'
-copyright = ': none, this document is available as a public service'
-author = 'Bruce Ravel'
+project_copyright = '%Y, Pursuant to 17USC§105 works of NIST employees are not subject to copyright protection in the United States.'
+author = 'Bruce Ravel -- Pursuant to 17USC§105, works of NIST employees are not subject to copyright protection in the United States.'
 
 # The full version, including alpha/beta/rc tags
 release = '0.1'
